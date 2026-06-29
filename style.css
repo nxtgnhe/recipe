@@ -1,0 +1,95 @@
+body {
+    font-family: 'Young Serif';
+    background-color: rgb(243, 229, 215);
+}
+.section {
+    background-color: white;
+    margin: 128px 256px;
+    border-radius: 24px;
+    padding: 40px;
+    width: 736px;
+    height: 1700px;
+}
+.img {
+  background-image: url('img/omelette.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center; 
+  width: 656px;
+  height: 300px;
+  padding: 40px;
+  margin-bottom: 40px;
+    
+}
+.h2 {
+    font-weight: normal;
+}
+.preparation h2, .preparation li{
+    color: #7a284e;
+}
+
+
+.preparation span {
+    color: black;
+}
+
+.preparation {
+    background-color: #fff7fb;
+    border-radius: 12px;
+    padding: 24px;
+    width: 656px;
+    height: 172px;
+}
+
+.preparation ul {
+    line-height: 2em;
+  
+}
+
+.ingredients h2, .ingredients li, .instructions h2, .instructions li{
+    color: rgb(133, 70, 50);
+}
+
+.ingredients span, .instructions span {
+    color: black;
+    font-weight: normal;
+}
+
+.ingredients ul, .instructions ol {
+    line-height: 2em;
+}
+
+.ingredients {
+    border-bottom: 1px solid rgb(227, 221, 215);
+}
+
+.instructions li {
+    font-weight: bold;
+}
+
+.instructions {
+    border-bottom: 1px solid rgb(227, 221, 215);
+}
+
+.nutrition h2, .nutrition .kcal {
+    color: rgb(133, 70, 50);
+    font-weight: bold;
+    
+}
+table {
+    width: 100%;
+   
+    padding-left: 32px;
+    line-height: 2em;
+}
+td {
+    padding: 0;
+    margin: 0;
+    border-bottom: 1px solid rgb(227, 221, 215);
+   
+}
+
+
+footer {
+    border-bottom: 1px solid #aaaaaa;
+}
